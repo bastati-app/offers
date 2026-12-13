@@ -50,13 +50,13 @@
 <body>
 <div class="wrap">
   <div class="card">
-    <div class="brand"><b data-brand></b> <span class="temp">اسم مؤقت</span></div>
+    <div class="brand"><b data-brand></b> <span class="temp" id="tempChip">اسم مؤقت</span></div>
 
     <h1>موقع لمحلك: السعر والمدة والدفع</h1>
     <div class="fact">العرض ساري ١٤ يوم</div>
     <p class="intro">موقع تعريفي أو متجر إلكتروني، بسعر ومدة وطريقة دفع مكتوبين. مش محتاج مكالمة.</p>
 
-    <div class="note"><b>اسم الشركة مؤقت</b>الاسم التجاري لسه مش نهائي، فالاسم اللي فوق مؤقت وهيتغير قبل ما العرض يتبعت لأي حد.</div>
+    <div class="note" id="tempNote"><b>اسم الشركة مؤقت</b>الاسم التجاري لسه مش نهائي، فالاسم اللي فوق مؤقت وهيتغير قبل ما العرض يتبعت لأي حد.</div>
 
     <h2>اللي بتاخده، وبكام</h2>
     <div class="row"><div><div class="n">صفحة هبوط</div><div class="d">صفحة واحدة، يفتح على الموبايل الأول، وجاهز يظهر على جوجل · ٥ أيام عمل</div></div><div class="v">٤٬٠٠٠–٨٬٠٠٠ جنيه</div></div>
@@ -107,6 +107,11 @@
   /* الاسم التجاري: غيّر السطر ده بس بعد قرار هشام. الجاهز: "بسطتي ويب" */
   const BRAND = "ورشة الويب";
   document.querySelectorAll('[data-brand]').forEach(function (el) { el.textContent = BRAND; });
+  /* شارة «اسم مؤقت» وصندوق التنبيه بيختفوا أوتوماتيك لما الاسم يتغير */
+  if (BRAND !== "ورشة الويب") {
+    var c = document.getElementById('tempChip'); if (c) c.remove();
+    var n = document.getElementById('tempNote'); if (n) n.remove();
+  }
 </script>
 </body>
 </html>
