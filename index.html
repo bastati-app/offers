@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع لمحلك: السعر والمدة والدفع</title>
+<meta name="description" content="موقع تعريفي أو متجر إلكتروني، بسعر ومدة وطريقة دفع مكتوبين، من غير مكالمة.">
+<style>
+  :root{--ink:#251f21;--ink2:#585254;--teal:#4f8a7b;--line:#eae9ea;--sand:#faf9f8;--page:#fff}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--sand);color:var(--ink);font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;-webkit-text-size-adjust:100%}
+  .wrap{max-width:820px;margin:0 auto;padding:28px 16px 64px}
+  .card{background:var(--page);border-radius:24px;box-shadow:0 1px 3px rgba(0,0,0,.06);padding:34px 30px 30px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink2);margin-bottom:18px}
+  .brand b{color:var(--ink);font-weight:700;font-size:14px}
+  .temp{background:#f4f1ee;color:#7a6a5f;border-radius:999px;padding:2px 10px;font-size:11px}
+  h1{font-size:30px;line-height:1.25;margin:6px 0 10px;font-weight:700}
+  .fact{color:var(--teal);font-weight:700;font-size:14px;margin-bottom:14px}
+  .intro{color:var(--ink2);font-size:15px;margin:0 0 26px}
+  h2{font-size:19px;margin:34px 0 10px;font-weight:700}
+  .label{font-size:12px;color:var(--ink2);margin-bottom:2px}
+  .note{background:var(--sand);border-right:3px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;color:var(--ink2)}
+  .note b{color:var(--ink);display:block;margin-bottom:2px;font-size:14px}
+  ul{margin:0;padding-inline-start:20px}
+  li{font-size:14.5px;margin-bottom:6px}
+  .row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row .n{font-weight:600;font-size:15.5px}
+  .row .d{color:var(--ink2);font-size:13.5px}
+  .row .v{color:var(--teal);font-weight:700;font-size:15px;white-space:nowrap}
+  .facts{display:grid;gap:0}
+  .f{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .f:last-child{border-bottom:0}
+  .f span:first-child{color:var(--ink2);min-width:120px}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;padding-inline-start:34px;position:relative;margin-bottom:12px}
+  .steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--sand);color:var(--ink2);font-size:12px;display:flex;align-items:center;justify-content:center}
+  .warn{background:#fbf7f2;border-right:3px solid #e6d9c8;border-radius:10px;padding:14px 16px;font-size:14px}
+  .warn b{display:block;margin-bottom:4px}
+  footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
+  @media (max-width:560px){
+    .card{padding:24px 18px;border-radius:18px}
+    h1{font-size:24px}
+    .row{flex-wrap:wrap}
+    .row .v{width:100%;margin-top:4px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="brand"><b data-brand></b> <span class="temp">اسم مؤقت</span></div>
+
+    <h1>موقع لمحلك: السعر والمدة والدفع</h1>
+    <div class="fact">العرض ساري ١٤ يوم</div>
+    <p class="intro">موقع تعريفي أو متجر إلكتروني، بسعر ومدة وطريقة دفع مكتوبين. مش محتاج مكالمة.</p>
+
+    <div class="note"><b>اسم الشركة مؤقت</b>الاسم التجاري لسه مش نهائي، فالاسم اللي فوق مؤقت وهيتغير قبل ما العرض يتبعت لأي حد.</div>
+
+    <h2>اللي بتاخده، وبكام</h2>
+    <div class="row"><div><div class="n">صفحة هبوط</div><div class="d">صفحة واحدة، يفتح على الموبايل الأول، وجاهز يظهر على جوجل · ٥ أيام عمل</div></div><div class="v">٤٬٠٠٠–٨٬٠٠٠ جنيه</div></div>
+    <div class="row"><div><div class="n">موقع تعريفي لشركة</div><div class="d">من ٥ لـ ٨ صفحات، أخبار وخدمات وتواصل · ١٠ أيام عمل</div></div><div class="v">١٤٬٠٠٠–٢٥٬٠٠٠ جنيه</div></div>
+    <div class="row"><div><div class="n">موقع بلوحة تحكم</div><div class="d">محتوى بيتعدل من غير مبرمج، ونسخة عربي وإنجليزي · ٢٠ يوم عمل</div></div><div class="v">٢٦٬٠٠٠–٧٠٬٠٠٠ جنيه</div></div>
+    <div class="row"><div><div class="n">متجر إلكتروني</div><div class="d">منتجات وسلة ودفع وشحن، ولوحة تحكم للطلبات · ٢٥ يوم عمل</div></div><div class="v">٤٠٬٠٠٠–١٥٠٬٠٠٠ جنيه</div></div>
+
+    <h2>المدة والدفع</h2>
+    <div class="facts">
+      <div class="f"><span>المدة</span><span>من يوم استلام المحتوى كامل</span></div>
+      <div class="f"><span>الدفعة الأولى</span><span>٥٠ بالمئة عند بدء الشغل</span></div>
+      <div class="f"><span>الدفعة التانية</span><span>٥٠ بالمئة عند التسليم، وقبل فتح الموقع للناس</span></div>
+      <div class="f"><span>المراجعات</span><span>٣ مراجعات</span></div>
+    </div>
+
+    <h2>اللي داخل واللي مش داخل</h2>
+    <div class="label">داخل الشغل</div>
+    <ul>
+      <li>الصفحة الرئيسية وصفحات المحل، مصممة ومسجّلة على الموبايل</li>
+      <li>ربط الدومين وخريطة جوجل، وتسجيل الموقع في Google Search Console</li>
+      <li>٣ مراجعات على التصميم</li>
+      <li>تدريب ساعة على تحديث المحتوى، وتسليم الملفات والحسابات</li>
+    </ul>
+    <div class="label" style="margin-top:16px">مش داخل</div>
+    <ul>
+      <li>كتابة المحتوى أو تصوير المنتجات</li>
+      <li>الإعلانات الممولة</li>
+      <li>سعر الدومين والاستضافة السنوية</li>
+      <li>أي تعديل بعد التسليم خارج المراجعات التلاتة</li>
+    </ul>
+    <div class="note" style="margin-top:14px"><b>في المتجر</b>بوابة الدفع والشحن بيتظبطوا معاك بعد كده، ومش داخلين في مدة الـ٢٥ يوم.</div>
+
+    <h2>إزاي بنشتغل</h2>
+    <ol class="steps">
+      <li>تبعت المحتوى والصور على نفس الرسالة</li>
+      <li>نبعتلك التصميم تشوفه قبل أي كود</li>
+      <li>٣ مراجعات، وبعدها التسليم</li>
+      <li>دفع النص التاني، وبعدها بنفتح الموقع للناس</li>
+    </ol>
+
+    <h2>السعر النهائي</h2>
+    <div class="warn"><b>السعر النهائي</b>الأسعار بتتحدد بعد ما نعرف عدد الصفحات والصور وحجم الشغل المطلوب. الأرقام فوق حدود، والرقم النهائي بييجي في عرض واحد قبل ما تدفع أي حاجة.</div>
+
+    <footer>العرض ساري ١٤ يوم من تاريخه. الرد على نفس الرسالة كفاية، ومفيش مكالمات. مفيش حاجة اتحجزت أو اتدفعت من الصفحة دي.</footer>
+  </div>
+</div>
+<script>
+  /* الاسم التجاري: غيّر السطر ده بس بعد قرار هشام. الجاهز: "بسطتي ويب" */
+  const BRAND = "ورشة الويب";
+  document.querySelectorAll('[data-brand]').forEach(function (el) { el.textContent = BRAND; });
+</script>
+</body>
+</html>
